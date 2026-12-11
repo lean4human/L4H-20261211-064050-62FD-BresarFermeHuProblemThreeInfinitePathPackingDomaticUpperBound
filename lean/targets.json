@@ -9,5 +9,35 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-064050-62FD-BresarFermeHuProblemThreeInfinitePathPackingDomaticUpperBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Is it true that $\\chi_{\\rho,k}(P_\\infty)\\le k-1$ for every integer $k\\ge 4$?",
+          "title": "An upper bound for the packing domatic chromatic number of the two-way infinite path",
+          "value": "A resolution would decide whether every integer number of parts from four onward admits a packing coloring of the two-way infinite path with a broadcast dominating partition and with the largest allowed color one less than the number of parts."
+        },
+        "zh": {
+          "statement": "对每个整数 $k\\ge 4$，是否都有 $\\chi_{\\rho,k}(P_\\infty)\\le k-1$？",
+          "title": "双向无限路的填充支配划分色数上界",
+          "value": "对于每个至少为四的部数，本题询问能否把双向无限路的顶点划分为相应数量的广播支配集，同时使填充着色的最大颜色至多为部数减一。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Boštjan Brešar",
+          "Jasmina Ferme",
+          "Wenjie Hu"
+        ],
+        "locator": "Section Five, Problem Three, printed and PDF page twenty-one.",
+        "path": "README.md",
+        "prior_credit": "Boštjan Brešar, Jasmina Ferme and Wenjie Hu posed the question in Section Five and proved the upper bound for four, five and six parts in Theorem Three dot Six.",
+        "revision": "d924be18594e393bc44233700e60a802f979c394",
+        "sha256": "e283124e65e1f95e9cb1c6cb19b4073d4ac1b6a1e83e65a1493974bcbba650d1"
+      },
+      "state": "preparing",
+      "target_digest": "5a761c98135374e4ee1ec2f56c6941216882625afb5ad6645da83b10de13d8ac"
+    }
+  }
 }
