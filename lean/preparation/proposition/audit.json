@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At four the bound is three. The guard excludes smaller integers and makes natural subtraction agree with ordinary subtraction on the entire range.",
+      "clause": "universal-upper-bound",
+      "conclusion": "The direction is at most k minus one. A realization at that bound implies the inequality, and a realization at the finite minimum fits that bound.",
+      "definitions": "Definition 1.1 gives the invariant as the least positive feasible palette bound in the ordinary packing specialization.",
+      "dependencies": "Section Five, Problem Three, on page twenty-one supplies the quantifier and direction. Definition 1.1 supplies the feasible palette interpretation.",
+      "hypotheses": "The path is fixed to the two-way infinite path. The parameter hypothesis in the question is that k is at least four.",
+      "nonvacuity": "Four satisfies the guard, and the guard holds for arbitrarily large natural numbers. Each qualifying value requires actual witnesses.",
+      "quantifiers": "For every integer k at least four, the target requires one realization for that k. Both witness functions are inside the universal binder.",
+      "scope_and_credit": "Brešar, Ferme and Hu ask for the full bound. Theorem 3.6 handles four through six, and the six-part reader question asks for the exact value.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At equal indices the metric is zero. Packing excludes equal indices while coverage permits a vertex to cover itself.",
+      "clause": "integer-path-and-metric",
+      "conclusion": "The target uses the same absolute-difference metric for the strict packing comparison and the inclusive broadcast comparison.",
+      "definitions": "Identify a vertex indexed by an integer with that integer. The shortest distance along the path equals the absolute difference of the indices.",
+      "dependencies": "Section One, page two, defines shortest-path distance. Section Three, page thirteen, specifies the indexing of the infinite path.",
+      "hypotheses": "The first sentence of the proof of Theorem 3.6 fixes the two-way infinite path with vertices indexed in both directions.",
+      "nonvacuity": "The integer indexing has a vertex at zero and extends without endpoints, so both tests range over the two-way path.",
+      "quantifiers": "Both the separated pair and every covered vertex and witness range over all integers, allowing coordinates of either sign.",
+      "scope_and_credit": "The graph is the one used by the original authors for their infinite-path results. Problem Two addresses a separate family of finite paths.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At the smallest admissible part count the palette contains one, two and three. A value of zero is excluded at every vertex.",
+      "clause": "positive-bounded-palette",
+      "conclusion": "Every color is at least one and at most the part count minus one. The palette specifies allowed values and can contain unused colors.",
+      "definitions": "The source palette is the successive integers from one through the chosen upper bound. A natural-valued map with pointwise bounds represents it.",
+      "dependencies": "The source abstract spells out the finite palette. Section One and Definition 1.1 use that palette for the ordinary packing setting.",
+      "hypotheses": "The source defines feasibility for a positive integer palette bound. Problem Three uses the part count minus one, which is positive.",
+      "nonvacuity": "The palette is nonempty for every admissible part count. The packing and domination constraints still require the same coloring to work.",
+      "quantifiers": "For each permitted part count, one coloring is defined on all integer vertices. All vertices obey the same palette bound.",
+      "scope_and_credit": "This is the positive ordinary packing palette of Brešar, Ferme and Hu. It specializes their more general sequence formulation.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A distance equal to the common color fails. A repeated vertex is excluded and different colors do not trigger the comparison.",
+      "clause": "strict-same-color-separation",
+      "conclusion": "The distance is strictly greater than the common color. Lean puts the common color on the left of the strict less-than relation.",
+      "definitions": "In ordinary packing, the distance threshold for a color is that positive color itself. Casting to integers permits comparison with the metric.",
+      "dependencies": "The abstract and Section One, page three, give the same-color rule and identify the ordinary packing sequence.",
+      "hypotheses": "The vertices must be distinct and their colors equal. The preceding palette clause applies to that same coloring.",
+      "nonvacuity": "The path has distinct vertices at arbitrarily many distances. The condition restricts which such vertices can share a color.",
+      "quantifiers": "The clause applies to every pair of integer vertices under the guards for distinct indices and equal colors.",
+      "scope_and_credit": "The rule matches the original authors’ ordinary packing requirement and allows arbitrary colorings of the two-way path.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first and last finite labels correspond to the first and last paper part indices. The coverage condition rules out empty fibers.",
+      "clause": "single-global-partition",
+      "conclusion": "Every label has a nonempty fiber because coverage at vertex zero produces a vertex of that label. Thus there are exactly k parts.",
+      "definitions": "A total map into the finite label type gives pairwise disjoint fibers whose union is the entire integer vertex set.",
+      "dependencies": "Page two defines the broadcast domatic partition and page three uses it in the packing specialization.",
+      "hypotheses": "The count is fixed by k. The source labels one through k correspond to the Lean finite labels by shifting each index down by one.",
+      "nonvacuity": "Every part of the single fixed partition must cover the entire integer line using the one chosen coloring.",
+      "quantifiers": "One class label map is chosen together with the coloring for each k. Coverage then applies to every vertex and every label.",
+      "scope_and_credit": "The parts are the broadcast domatic parts of the original paper. Vertices with the same color may belong to different parts.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A vertex at exactly the witness radius is covered. A vertex can serve as its own witness for its own part.",
+      "clause": "broadcast-coverage",
+      "conclusion": "The absolute distance to the witness is at most the color at that witness. Equality satisfies the bound.",
+      "definitions": "The witness covers within a radius equal to its own color. The palette clause ensures that this broadcast radius is positive.",
+      "dependencies": "Equation One and the broadcast partition definition on page two supply positivity and coverage. The page-three paragraph restates this for packing.",
+      "hypotheses": "The witness must belong to the requested part and use the same palette-bounded coloring as every other clause.",
+      "nonvacuity": "Every part must cover every vertex. The witness can depend on both the covered vertex and the label while the partition stays fixed.",
+      "quantifiers": "For every integer vertex and every one of the k labels, there exists an integer witness in the corresponding part.",
+      "scope_and_credit": "The source authors require every part of the same partition to broadcast-dominate, with strength supplied by the packing coloring.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "When no palette is feasible the source value is infinite and existence fails. When the finite minimum equals the bound its witnesses suffice.",
+      "clause": "minimum-and-infinite-convention",
+      "conclusion": "A finite minimum at most the bound gives witnesses at that bound. Conversely, witnesses at the bound make the minimum at most that bound.",
+      "definitions": "Definition 1.1 assigns infinity for an empty feasible set. A nonempty set of feasible positive integer bounds has a least member.",
+      "dependencies": "Definition 1.1 on page three gives the minimum and infinity convention. The ordinary packing specialization follows it on the same page.",
+      "hypotheses": "The proposed upper bound is finite and positive. Increasing an allowed bound preserves the same coloring and partition.",
+      "nonvacuity": "A finite least-palette bound depends on actual feasibility. Lean asks for that feasibility directly for each qualifying part count.",
+      "quantifiers": "For each admissible k the source takes the least over all feasible positive palette bounds. The target tests existence at the proposed bound.",
+      "scope_and_credit": "The formulation preserves the full source question by expressing the authors’ inequality through feasibility at the specified palette.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "341d91fdab7f893da6e7db7ff205b36a06f9ba3e105b34ad1f3c82526c615a6d",
+  "repository": "lean4human/L4H-20261211-064050-62FD-BresarFermeHuProblemThreeInfinitePathPackingDomaticUpperBound",
+  "reviewer_operation": "site-review-EfhpuncLRkZWDSEykKIHUR5Fl-5yfR8Xtr0Z2fPexWE",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The paper, the frozen manuscript and the Lean proposition agree on the ordinary positive palette, both directions of the infinite path, strict separation of distinct same-color vertices and inclusive broadcast coverage by each part of a single partition. The least-palette definition and monotonicity in the allowed colors make the finite upper bound equivalent to existence at that palette. The binder retains every integer part count from four onward. The paper’s solved cases and its independent exact-value question for six parts leave the full scope of Problem Three intact.",
+  "source_digest": "e283124e65e1f95e9cb1c6cb19b4073d4ac1b6a1e83e65a1493974bcbba650d1",
+  "target_id": "proposition"
+}

@@ -24,6 +24,30 @@
           "value": "对于每个至少为四的部数，本题询问能否把双向无限路的顶点划分为相应数量的广播支配集，同时使填充着色的最大颜色至多为部数减一。"
         }
       },
+      "review": {
+        "boundary_cases": "The range begins at four, so subtracting one yields a positive palette bound. Equality counts for broadcast coverage and fails strict separation for distinct same-color vertices.",
+        "correspondence": {
+          "conclusion": "The target asks for feasibility with a palette bounded by one less than the part count. This is equivalent to the paper’s upper bound on the least feasible palette.",
+          "correspondence": "Each part is a label fiber and is nonempty by coverage. The graph distance is the absolute difference, with strict comparison for equal colors and inclusive comparison to the witness color for coverage.",
+          "definitions": "Section One gives strict same-color separation, the broadcast condition and the least palette bound in Definition 1.1. The proof of Theorem 3.6 indexes the path by integers.",
+          "hypotheses": "The count is at least four. Colors are positive and both maps are defined on the entire integer line. One coloring and one partition serve the packing and coverage tests.",
+          "reviewer": "site-review-EfhpuncLRkZWDSEykKIHUR5Fl-5yfR8Xtr0Z2fPexWE",
+          "scope": "The question includes every eligible part count. Theorem 3.6 covers four through six. The exact six-part reader question and the finite-path Problem Two have their own scopes.",
+          "source_statement": "Problem Three on printed and PDF page twenty-one asks whether the bound of one fewer colors than parts holds for every integer part count from four onward on the two-way infinite path."
+        },
+        "dependencies": "The declaration directly uses Mathlib integer absolute value, natural arithmetic and finite labels. The first section and Theorem 3.6 explain the represented graph quantities.",
+        "domains": "A vertex index is an arbitrary integer. Colors are positive naturals subject to the palette bound and part labels form a finite set of the prescribed size.",
+        "evidence": {
+          "audit_sha256": "7ddd4eadeb08441c4b899b1fae02fba5669d96bf2877b00f58254bd44ff50aaa",
+          "owner_pull_request": 1,
+          "proposal_sha256": "341d91fdab7f893da6e7db7ff205b36a06f9ba3e105b34ad1f3c82526c615a6d"
+        },
+        "nonvacuity": "The path contains the vertex at zero, every part has a witness for that vertex, and the guard admits arbitrarily large part counts. The cited theorem covers the three smallest admissible cases.",
+        "preparer": "site-publication-d924be18594e393bc44233700e60a802f979c394",
+        "reviewer": "site-review-EfhpuncLRkZWDSEykKIHUR5Fl-5yfR8Xtr0Z2fPexWE",
+        "source_sha256": "e283124e65e1f95e9cb1c6cb19b4073d4ac1b6a1e83e65a1493974bcbba650d1",
+        "target_digest": "5a761c98135374e4ee1ec2f56c6941216882625afb5ad6645da83b10de13d8ac"
+      },
       "source": {
         "authors": [
           "Boštjan Brešar",
@@ -36,7 +60,7 @@
         "revision": "d924be18594e393bc44233700e60a802f979c394",
         "sha256": "e283124e65e1f95e9cb1c6cb19b4073d4ac1b6a1e83e65a1493974bcbba650d1"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "5a761c98135374e4ee1ec2f56c6941216882625afb5ad6645da83b10de13d8ac"
     }
   }
